@@ -71,6 +71,7 @@ Linux / macOS 手动命令：
 - 样例1：`1-in.wav`、`1-protect.wav`、`1-voice.wav`、`1-content.wav`
 - 样例2：`2-in.wav`、`2-protect.wav`、`2-voice.wav`、`2-content.wav`
 - 样例3：`3-in.wav`、`3-protect.wav`、`3-voice.wav`、`3-content.wav`
+- 长录音样例：`long-in.wav`、`long-content.wav`
 
 主要结果：
 - 防克隆：平均声纹相似度由 0.913 降至 0.539。
@@ -91,3 +92,4 @@ Linux / macOS 手动命令：
 - 方法索引：`public/methods/index.json`
 - 样例目录：`public/samples/group_voice/`
 - 许可证：`algorithms/group_voice/LICENSE-Apache.txt`
+- 实验记录：`algorithms/group_voice/docs/measure.csv`、`codec.csv`、`long.txt`

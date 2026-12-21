@@ -55,7 +55,23 @@
       "input": { "src": "samples/group_voice/1-in.wav", "kind": "audio", "label": "原始录音" },
       "output": { "src": "samples/group_voice/1-content.wav", "kind": "audio", "label": "内容匿名结果" },
       "parameters": { "mode": "content" }
-    }
+    },
+{
+  "title": "长录音-内容匿名",
+  "description": "69秒拼接长录音，规则口头语命中数由20降至0。",
+  "input": {
+    "src": "samples/group_voice/long-in.wav",
+    "kind": "audio",
+    "label": "长录音原始输入"
+  },
+  "output": {
+    "src": "samples/group_voice/long-content.wav",
+    "kind": "audio",
+    "label": "长录音内容匿名结果"
+  },
+  "parameters": {
+    "mode": "content"
+  }
   ],
   "adapter": {
     "type": "http",
