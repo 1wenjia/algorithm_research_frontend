@@ -59,6 +59,6 @@
   ],
   "adapter": {
     "type": "http",
-    "endpoint": "https://你的华为云地址/process"
+    "endpoint": "http://120.46.158.251:8765/process"
   }
 }
